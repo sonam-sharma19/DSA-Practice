@@ -7,8 +7,16 @@ Source: Striver A2Z
 
 Approach:
 1. Iterate through the array.
-2. 
+2. Check each element 
 
-Time Complexity: O(n)
-Space Complexity: O(1)
 """
+arr = [2,3,4,7,8]
+
+def check_sorted(arr):
+
+    for i in range(len(arr) - 1):
+        if arr[i] > arr[i+1]:
+            return False
+    return True
+
+print(check_sorted(arr))
