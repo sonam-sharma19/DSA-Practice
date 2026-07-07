@@ -10,6 +10,9 @@ Approach:
 2. Shift all remaining elements one position to the left.
 3. Place the stored element at the last index.
 4. Return the rotated array.
+
+Time Complexcity : 0(n)
+Space Complexcity : 0(1)
 """
 def Left_rotate(arr):
     temp = arr[0]
