@@ -1,5 +1,5 @@
 """
-Problem 8: Right Rotate an Array by One Place
+Problem 9: Right Rotate an Array by One Place
  
 Topic: Arrays
 Difficulty: Easy
