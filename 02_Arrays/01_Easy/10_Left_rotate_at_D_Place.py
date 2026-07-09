@@ -25,3 +25,5 @@ Time Complexcity : O(n)
 Space Complexcity : O(1)
 
 """
+def reverse():
+    pass
