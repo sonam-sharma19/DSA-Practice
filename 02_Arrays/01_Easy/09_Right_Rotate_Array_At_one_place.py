@@ -11,8 +11,8 @@ Approach:
 3. Place the stored element at the First index.
 4. Return the rotated array.
 
-Time Complexcity : 0(n)
-Space Complexcity : 0(1)
+Time Complexcity : O(n)
+Space Complexcity : O(1)
 
 """
 def Right_rotate(arr):

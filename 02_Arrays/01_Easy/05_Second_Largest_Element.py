@@ -10,17 +10,6 @@ Approach:
 2. Keep track of the maximum element.
 
 """
-# def second_largest(arr):
-#     largest = arr[0]
-#     second_largest = arr[0]
-#     for num in arr:
-#         if num > largest:
-#             largest = num
-#             second_largest = largest
-#     return largest , second_largest
-
-# arr = [3,4,2,1]
-# print("second_largest:",second_largest(arr))
 
 def second_largest(arr):
 
