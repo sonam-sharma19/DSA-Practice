@@ -16,5 +16,6 @@ def missing_number(arr):
         actual_sum += num
     return expectes_sum - actual_sum
 
+#example test
 arr=[1,2,3,5]
 print(missing_number(arr))
